@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Presentación PUCV</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6;
+            color: #1f2937;
+        }
+        .slide {
+            transition: opacity 0.5s ease-in-out;
+        }
+    </style>
+</head>
+<body class="flex items-center justify-center min-h-screen p-4">
+
+    <div id="presentation-container" class="bg-white rounded-2xl shadow-xl w-full max-w-4xl min-h-[60vh] flex flex-col p-8 md:p-12">
+        
+        <!-- Diapositivas -->
+        <div id="slides-container" class="flex-grow flex flex-col justify-center">
+            
+            <!-- Diapositiva 1 -->
+            <div id="slide-1" class="slide" data-title="Portada">
+                <h1 class="text-3xl md:text-5xl font-extrabold text-center mb-4 text-blue-700">Modelo Educativo</h1>
+                <h2 class="text-xl md:text-3xl font-semibold text-center text-gray-800">Pontificia Universidad Católica de Valparaíso</h2>
+                <p class="text-center mt-6 text-gray-500">Un análisis de sus fundamentos y su visión para el futuro.</p>
+            </div>
+
+            <!-- Diapositiva 2 -->
+            <div id="slide-2" class="slide hidden" data-title="Detalles Generales">
+                <h2 class="text-2xl md:text-3xl font-bold text-center mb-6 text-gray-800">Detalles Generales de la Institución</h2>
+                <ul class="list-disc list-inside space-y-4 text-lg md:text-xl text-gray-600">
+                    <li>La PUCV es la cuarta universidad más antigua de Chile. Su modelo educativo busca la formación de personas basada en la dignidad y la libertad.</li>
+                    <li>El modelo se basa en 3 ideas matrices y 4 pilares conceptuales que guían la formación integral del estudiante.</li>
+                    <li>Estos pilares son: formación integral, formación de excelencia, formación a lo largo de la vida y formación con vinculación permanente con el medio.</li>
+                </ul>
+            </div>
+
+            <!-- Diapositiva 3 -->
+            <div id="slide-3" class="slide hidden" data-title="Problemática Central">
+                <h2 class="text-2xl md:text-3xl font-bold text-center mb-6 text-gray-800">Problemática Central</h2>
+                <p class="text-lg md:text-xl text-gray-600 text-center mb-4">
+                    La universidad debe adaptarse a los desafíos de la sociedad del conocimiento, caracterizada por un mundo dinámico y con crecientes exigencias de calidad.
+                </p>
+                <ul class="list-disc list-inside space-y-4 text-lg md:text-xl text-gray-600">
+                    <li>La problemática principal es la necesidad de adecuar la formación a las demandas de la sociedad actual, valorando las habilidades transversales.</li>
+                    <li>Esto se debe a que el contexto ha cambiado, con un acceso masivo a información y una mayor competitividad internacional.</li>
+                </ul>
+            </div>
+
+            <!-- Diapositiva 4 -->
+            <div id="slide-4" class="slide hidden" data-title="Factores que Impulsaron">
+                <h2 class="text-2xl md:text-3xl font-bold text-center mb-6 text-gray-800">Factores que Impulsaron el Modelo</h2>
+                <ul class="list-disc list-inside space-y-4 text-lg md:text-xl text-gray-600">
+                    <li>Fue una decisión institucional del Plan de Desarrollo Estratégico 2017-2022.</li>
+                    <li>Se basó en la experiencia acumulada de procesos previos como la "Propuesta Formativa" (2009) y el "Proyecto Educativo de Pregrado" (2015).</li>
+                    <li>La participación clave de toda la comunidad universitaria (académicos, estudiantes, egresados y empleadores) fue un factor fundamental en su creación.</li>
+                </ul>
+            </div>
+            
+            <!-- Diapositiva 5 -->
+            <div id="slide-5" class="slide hidden" data-title="Resultados Obtenidos">
+                <h2 class="text-2xl md:text-3xl font-bold text-center mb-6 text-gray-800">Resultados Obtenidos y Esperados</h2>
+                <ul class="list-disc list-inside space-y-4 text-lg md:text-xl text-gray-600">
+                    <li>El modelo busca la formación integral de personas con un desarrollo de habilidades transversales.</li>
+                    <li>Se espera consolidar un sistema interno de aseguramiento de la calidad basado en evidencias de aprendizaje.</li>
+                    <li>Los egresados deben poseer un sello valórico institucional y la capacidad para un desempeño profesional de prestigio.</li>
+                </ul>
+            </div>
+
+            <!-- Diapositiva 6 -->
+            <div id="slide-6" class="slide hidden" data-title="Lecciones Aprendidas">
+                <h2 class="text-2xl md:text-3xl font-bold text-center mb-6 text-gray-800">Lecciones Aprendidas</h2>
+                <ul class="list-disc list-inside space-y-4 text-lg md:text-xl text-gray-600">
+                    <li>El centro y motor del proceso formativo es la relación entre profesores y estudiantes.</li>
+                    <li>Se reconoce que el estudiante es el artífice de su propio aprendizaje, mientras el profesor es un facilitador.</li>
+                    <li>Un modelo educativo debe ser construido desde la historia y con la participación de toda la comunidad.</li>
+                </ul>
+            </div>
+
+            <!-- Diapositiva 7 -->
+            <div id="slide-7" class="slide hidden" data-title="Tecnología y Temáticas">
+                <h2 class="text-2xl md:text-3xl font-bold text-center mb-6 text-gray-800">Asociación al Uso de Tecnologías Emergentes</h2>
+                <ul class="list-disc list-inside space-y-4 text-lg md:text-xl text-gray-600">
+                    <li>El documento destaca el rol de las TICs para el aprendizaje autónomo y activo.</li>
+                    <li>Esto se alinea con la necesidad de integrar tecnologías en la educación del siglo XXI para desarrollar competencias transversales.</li>
+                    <li>La universidad busca que sus académicos utilicen las tecnologías con un sentido pedagógico que mejore la experiencia de aprendizaje.</li>
+                </ul>
+                <div class="flex justify-center mt-6">
+                    
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Controles de navegación -->
+        <div class="flex justify-between mt-8">
+            <button id="prev-btn" class="px-6 py-3 bg-blue-500 text-white font-semibold rounded-full shadow-lg hover:bg-blue-600 transition-colors duration-300 disabled:opacity-50 disabled:cursor-not-allowed">Anterior</button>
+            <div id="page-info" class="self-center font-semibold text-gray-600"></div>
+            <button id="next-btn" class="px-6 py-3 bg-blue-500 text-white font-semibold rounded-full shadow-lg hover:bg-blue-600 transition-colors duration-300">Siguiente</button>
+        </div>
+    </div>
+
+    <script>
+        const slides = document.querySelectorAll('.slide');
+        const prevBtn = document.getElementById('prev-btn');
+        const nextBtn = document.getElementById('next-btn');
+        const pageInfo = document.getElementById('page-info');
+        let currentSlide = 0;
+
+        function showSlide(index) {
+            slides.forEach((slide, i) => {
+                slide.classList.add('hidden');
+                slide.style.opacity = '0';
+                if (i === index) {
+                    slide.classList.remove('hidden');
+                    setTimeout(() => { slide.style.opacity = '1'; }, 10);
+                }
+            });
+            updateButtons();
+            updatePageInfo();
+        }
+
+        function updateButtons() {
+            prevBtn.disabled = currentSlide === 0;
+            nextBtn.disabled = currentSlide === slides.length - 1;
+        }
+
+        function updatePageInfo() {
+            pageInfo.textContent = `${currentSlide + 1} de ${slides.length}`;
+        }
+
+        prevBtn.addEventListener('click', () => {
+            if (currentSlide > 0) {
+                currentSlide--;
+                showSlide(currentSlide);
+            }
+        });
+
+        nextBtn.addEventListener('click', () => {
+            if (currentSlide < slides.length - 1) {
+                currentSlide++;
+                showSlide(currentSlide);
+            }
+        });
+        
+        // Initial state
+        showSlide(currentSlide);
+
+    </script>
+</body>
+</html>
